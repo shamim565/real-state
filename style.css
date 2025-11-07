@@ -200,7 +200,7 @@ ul {
 }
 
 .feature {
-  color: 1A1A1A;
+  color: #1a1a1a;
 }
 
 .pr-15 {
@@ -222,14 +222,13 @@ ul {
 .cities {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
+  gap: 20px;
 }
 
 .city {
   background-repeat: no-repeat;
   color: white;
   height: 395px;
-  margin-bottom: 40px;
   border: 1px solid #c2c2c2;
   border-radius: 16px;
 }
